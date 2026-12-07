@@ -30,19 +30,19 @@
     },
     {
       "month": "2026-06",
-      "value": 162
+      "value": 161
     },
     {
       "month": "2026-07",
-      "value": 102
+      "value": 86
     },
     {
       "month": "2026-08",
-      "value": 77
+      "value": 44
     },
     {
       "month": "2026-09",
-      "value": 80
+      "value": 79
     },
     {
       "month": "2026-10",
@@ -54,10 +54,10 @@
     },
     {
       "month": "2026-12",
-      "value": 547
+      "value": 599
     }
   ],
-  "active_days": 216,
+  "active_days": 202,
   "peak_day": 163,
   "longest_streak": 19,
   "languages": [
