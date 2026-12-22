@@ -1,0 +1,7 @@
+Subsets (printable ASCII) of two fonts, both licensed under the SIL Open Font
+License, Version 1.1: https://openfontlicense.org
+
+display.woff2  Funnel Display. Copyright 2023 The Funnel Project Authors
+               (https://github.com/Dicotype/Funnel)
+mono.woff2     Martian Mono. Copyright 2020 The Martian Mono Project Authors
+               (https://github.com/evilmartians/mono)
